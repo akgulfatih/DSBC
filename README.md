@@ -1,2 +1,2 @@
-# dsbc
+# DSBC
 Data Science Bootcamp
